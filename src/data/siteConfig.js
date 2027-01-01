@@ -59,17 +59,17 @@ export const COMPARISON = {
   traditional: {
     title: "Traditional Iron Grills",
     points: [
-      "Heavy bars block outside view and fresh airflow",
-      "Spoils clean exterior and balcony aesthetics",
-      "Prone to rusting, dust buildup, and repainting",
+      "Blocks outside view and fresh air",
+      "Spoils the clean look of your balcony",
+      "Rusts easily and needs repainting",
     ],
   },
   invisible: {
     title: "Ashirwad Invisible Grills",
     points: [
-      "Unobstructed panoramic view with slim 2 mm cables",
-      "Maintains clean, modern exterior architecture",
-      "Rust-proof SS 316 steel with zero repainting needed",
+      "Clear outside view with slim 2 mm wires",
+      "Keeps your balcony look neat and modern",
+      "Rust-proof SS 316 steel, no painting needed",
     ],
   },
 };
@@ -100,7 +100,7 @@ export const SERVICES = [
     tag: "Mosquito Protection",
     title: "Window Mosquito Net Fitting",
     description:
-      "Neat, fine-mesh nets fitted to your windows. Keeps mosquitoes out while letting fresh air and sunlight in.",
+      "Neat, fine-mesh nets fitted to your windows. Keeps mosquitoes out while letting fresh air in.",
     image: "/assets/mosquito-net.jpg",
     imageAlt: "Modern sliding apartment window fitted with sleek mosquito mesh net",
     imageClass: "object-center group-hover:scale-[1.03]",
