@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Ashirwad Invisible</title>
+    <meta
+      name="description"
+      content="Ashirwad Invisible provides high-tensile SS 316 balcony invisible grills and sleek window mosquito nets across Surat and Vadodara, Gujarat. Safety without compromising the view."
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta
+      property="og:title"
+      content="Ashirwad Invisible — Safety Without Compromising the View"
+    />
+    <meta
+      property="og:description"
+      content="Balcony invisible grill fitting (SS 316) and window mosquito nets in Surat &amp; Vadodara. 5+ years experience, 5,000+ happy clients."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/png" href="/favicon.png?v=4" />
+    <link rel="apple-touch-icon" href="/favicon.png?v=4" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Critical inline preloader CSS (shows at 0ms before React mounts) -->
+    <style>
+      html.is-loading,
+      html.is-loading body {
+        overflow: hidden;
+      }
+
+      #app-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 22px;
+        background: #ffffff;
+        transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+          visibility 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      #app-loader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .loader-logo {
+        height: 46px;
+        width: auto;
+        display: block;
+      }
+
+      .loader-track {
+        position: relative;
+        width: 148px;
+        height: 3px;
+        overflow: hidden;
+        border-radius: 999px;
+        background: rgba(17, 10, 88, 0.08);
+      }
+
+      .loader-bar {
+        position: absolute;
+        inset-block: 0;
+        left: 0;
+        width: 44%;
+        border-radius: 999px;
+        background: #00c4cb;
+        animation: ash-loader-slide 1.05s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      }
+
+      @keyframes ash-loader-slide {
+        0% {
+          transform: translateX(-110%);
+        }
+        100% {
+          transform: translateX(260%);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .loader-bar {
+          animation: none;
+          width: 100%;
+          opacity: 0.7;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      document.documentElement.classList.add("is-loading");
+    </script>
+    <div
+      id="app-loader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading Ashirwad Invisible"
+    >
+      <img
+        src="/assets/logo.png"
+        alt="Ashirwad Invisible"
+        width="168"
+        height="57"
+        class="loader-logo"
+      />
+      <div class="loader-track" aria-hidden="true">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

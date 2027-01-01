@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+
+# Local raw reference assets (not needed in deployed repo)
+Photos/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Vercel local files
+.vercel/
+
+# OS & editor files
+.DS_Store
+*.local
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
